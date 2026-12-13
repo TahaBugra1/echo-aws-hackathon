@@ -1,0 +1,33 @@
+[
+  {
+    "label": "Chrome virtual microphone",
+    "result": "Script ran on page and returned:\n```json\n{\"mode\":\"experience mode-live has-entity\",\"identity\":\"Kozmik\"}\n```"
+  },
+  {
+    "label": "low",
+    "result": "Script ran on page and returned:\n```json\n{\"mode\":\"experience mode-live has-entity\",\"amplitude\":0.44421314001054885,\"identity\":\"Kozmik\"}\n```"
+  },
+  {
+    "label": "mid",
+    "result": "Script ran on page and returned:\n```json\n{\"mode\":\"experience mode-live has-entity\",\"amplitude\":0.4429737749892969,\"identity\":\"Kozmik\"}\n```"
+  },
+  {
+    "label": "high",
+    "result": "Script ran on page and returned:\n```json\n{\"mode\":\"experience mode-live has-entity\",\"amplitude\":0.4428981613366585,\"identity\":\"Kozmik\"}\n```"
+  },
+  {
+    "label": "stop",
+    "result": "Script ran on page and returned:\n```json\n{\"track\":\"ended\",\"mode\":\"experience mode-idle has-entity\"}\n```"
+  },
+  {
+    "label": "png",
+    "result": "Script ran on page and returned:\n```json\n{\"type\":\"image/png\",\"bytes\":936318,\"width\":1366,\"height\":768}\n```"
+  },
+  {
+    "label": "new entity",
+    "result": "Script ran on page and returned:\n```json\n{\"mode\":\"experience mode-idle \",\"title\":\"Sesin nasıl bir varlığa dönüşürdü?\"}\n```"
+  },
+  {
+    "console": "## Console messages\n<no console messages found>"
+  }
+]

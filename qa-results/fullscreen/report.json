@@ -1,0 +1,153 @@
+{
+  "layouts": [
+    {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "canvas": [
+        1920,
+        1080
+      ],
+      "scrollWidth": 1920,
+      "controls": [
+        {
+          "label": "⛶　Tam ekran",
+          "left": 1747.609375,
+          "top": 18,
+          "right": 1856,
+          "bottom": 52
+        },
+        {
+          "label": "Mikrofonu Başlat ↗",
+          "left": 749.90625,
+          "top": 975,
+          "right": 953.21875,
+          "bottom": 1025
+        },
+        {
+          "label": "▷Sahne Demosunu Başlat",
+          "left": 965.21875,
+          "top": 975,
+          "right": 1170.078125,
+          "bottom": 1025
+        }
+      ]
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "canvas": [
+        390,
+        844
+      ],
+      "scrollWidth": 390,
+      "controls": [
+        {
+          "label": "⛶　Tam ekran",
+          "left": 263.609375,
+          "top": 12,
+          "right": 372,
+          "bottom": 46
+        },
+        {
+          "label": "Mikrofonu Başlat ↗",
+          "left": 18.234375,
+          "top": 759.40625,
+          "right": 184.8125,
+          "bottom": 806.40625
+        },
+        {
+          "label": "▷Sahne Demosunu Başlat",
+          "left": 193.8125,
+          "top": 759.40625,
+          "right": 371.75,
+          "bottom": 806.40625
+        }
+      ]
+    },
+    {
+      "viewport": [
+        1366,
+        768
+      ],
+      "canvas": [
+        1366,
+        768
+      ],
+      "scrollWidth": 1366,
+      "controls": [
+        {
+          "label": "⛶　Tam ekran",
+          "left": 1202.984375,
+          "top": 18,
+          "right": 1311.375,
+          "bottom": 52
+        },
+        {
+          "label": "Mikrofonu Başlat ↗",
+          "left": 472.90625,
+          "top": 671.96875,
+          "right": 676.21875,
+          "bottom": 721.96875
+        },
+        {
+          "label": "▷Sahne Demosunu Başlat",
+          "left": 688.21875,
+          "top": 671.96875,
+          "right": 893.078125,
+          "bottom": 721.96875
+        }
+      ]
+    }
+  ],
+  "samples": [
+    {
+      "mode": "experience mode-demo",
+      "intensity": 0,
+      "outerBrightness": 348189
+    },
+    {
+      "mode": "experience mode-demo",
+      "intensity": 0.4586961239557989,
+      "outerBrightness": 391649
+    },
+    {
+      "mode": "experience mode-demo",
+      "intensity": 0.901214722714503,
+      "outerBrightness": 422187
+    },
+    {
+      "mode": "experience mode-demo",
+      "intensity": 0.9959523736937146,
+      "outerBrightness": 498852
+    },
+    {
+      "mode": "experience mode-demo",
+      "intensity": 0.7891089547673695,
+      "outerBrightness": 485837
+    },
+    {
+      "mode": "experience mode-demo",
+      "intensity": 0.9545742227970122,
+      "outerBrightness": 525259
+    },
+    {
+      "mode": "experience mode-demo",
+      "intensity": 0.04408176023286158,
+      "outerBrightness": 371428
+    },
+    {
+      "mode": "experience mode-ended",
+      "outerBrightness": 350578
+    }
+  ],
+  "frames": {
+    "medianMs": 33.39999999999782,
+    "p95Ms": 50
+  },
+  "reduced": true,
+  "errors": []
+}

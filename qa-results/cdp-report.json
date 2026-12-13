@@ -1,0 +1,187 @@
+{
+  "reports": [
+    {
+      "width": 1920,
+      "height": 1080,
+      "scrollWidth": 1920,
+      "controls": [
+        {
+          "text": "⛶　Tam ekran",
+          "right": 1856,
+          "bottom": 52
+        },
+        {
+          "text": "Mikrofonu Başlat ↗",
+          "right": 953.21875,
+          "bottom": 1025
+        },
+        {
+          "text": "▷Sahne Demosunu Başlat",
+          "right": 1170.078125,
+          "bottom": 1025
+        }
+      ],
+      "active": {
+        "mode": "experience mode-demo",
+        "scrollWidth": 1920,
+        "controls": [
+          {
+            "text": "⛶　Tam ekran",
+            "right": 1856,
+            "bottom": 52
+          },
+          {
+            "text": "Mikrofonu Başlat ↗",
+            "right": 926.84375,
+            "bottom": 996
+          },
+          {
+            "text": "Durdur",
+            "right": 1042.46875,
+            "bottom": 996
+          },
+          {
+            "text": "↻Tekrar Oynat",
+            "right": 1196.46875,
+            "bottom": 996
+          }
+        ]
+      }
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "scrollWidth": 1366,
+      "controls": [
+        {
+          "text": "⛶　Tam ekran",
+          "right": 1311.375,
+          "bottom": 52
+        },
+        {
+          "text": "Mikrofonu Başlat ↗",
+          "right": 676.21875,
+          "bottom": 721.96875
+        },
+        {
+          "text": "▷Sahne Demosunu Başlat",
+          "right": 893.078125,
+          "bottom": 721.96875
+        }
+      ],
+      "active": {
+        "mode": "experience mode-demo",
+        "scrollWidth": 1366,
+        "controls": [
+          {
+            "text": "⛶　Tam ekran",
+            "right": 1311.375,
+            "bottom": 52
+          },
+          {
+            "text": "Mikrofonu Başlat ↗",
+            "right": 649.84375,
+            "bottom": 692.96875
+          },
+          {
+            "text": "Durdur",
+            "right": 765.46875,
+            "bottom": 692.96875
+          },
+          {
+            "text": "↻Tekrar Oynat",
+            "right": 919.46875,
+            "bottom": 692.96875
+          }
+        ]
+      }
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "controls": [
+        {
+          "text": "⛶　Tam ekran",
+          "right": 372,
+          "bottom": 46
+        },
+        {
+          "text": "Mikrofonu Başlat ↗",
+          "right": 184.8125,
+          "bottom": 806.40625
+        },
+        {
+          "text": "▷Sahne Demosunu Başlat",
+          "right": 371.75,
+          "bottom": 806.40625
+        }
+      ],
+      "active": {
+        "mode": "experience mode-demo",
+        "scrollWidth": 390,
+        "controls": [
+          {
+            "text": "⛶　Tam ekran",
+            "right": 372,
+            "bottom": 46
+          },
+          {
+            "text": "Mikrofonu Başlat ↗",
+            "right": 339.984375,
+            "bottom": 721.40625
+          },
+          {
+            "text": "Durdur",
+            "right": 172.578125,
+            "bottom": 777.40625
+          },
+          {
+            "text": "↻Tekrar Oynat",
+            "right": 301.796875,
+            "bottom": 777.40625
+          }
+        ]
+      }
+    }
+  ],
+  "samples": [
+    {
+      "mode": "experience mode-demo",
+      "intensity": 0
+    },
+    {
+      "mode": "experience mode-demo",
+      "intensity": 0.03336359336409388
+    },
+    {
+      "mode": "experience mode-demo",
+      "intensity": 0.18890039764544067
+    },
+    {
+      "mode": "experience mode-demo",
+      "intensity": 0.46457342875874924
+    },
+    {
+      "mode": "experience mode-demo",
+      "intensity": 0.9010682502346196
+    },
+    {
+      "mode": "experience mode-demo",
+      "intensity": 0.9446461413600736
+    },
+    {
+      "mode": "experience mode-demo",
+      "intensity": 0.04260495627110016
+    },
+    {
+      "mode": "experience mode-ended"
+    }
+  ],
+  "reduced": true,
+  "errors": [],
+  "performanceResult": {
+    "medianFrameMs": 50,
+    "p95FrameMs": 50.10000000000218
+  }
+}

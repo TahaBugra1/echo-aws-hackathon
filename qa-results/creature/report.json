@@ -1,0 +1,103 @@
+{
+  "identity": "Kozmik",
+  "downloads": [
+    "ECHO-Kozmik.png",
+    "ECHO-Kozmik.png.crdownload"
+  ],
+  "replayIdentity": "Kozmik",
+  "stoppedIdentity": "Kozmik",
+  "layouts": [
+    {
+      "width": 1920,
+      "height": 1080,
+      "scroll": 1920,
+      "controls": [
+        {
+          "label": "â›¶ã€€Tam ekran",
+          "left": 1747.609375,
+          "right": 1856,
+          "top": 18,
+          "bottom": 52
+        },
+        {
+          "label": "EtkileÅŸime GeÃ§ â†—",
+          "left": 757.09375,
+          "right": 946.046875,
+          "top": 926,
+          "bottom": 976
+        },
+        {
+          "label": "â–·Sahne Demosunu BaÅŸlat",
+          "left": 958.046875,
+          "right": 1162.90625,
+          "top": 926,
+          "bottom": 976
+        },
+        {
+          "label": "â†»ã€€Yeni VarlÄ±k OluÅŸtur",
+          "left": 817.5,
+          "right": 958.78125,
+          "top": 988,
+          "bottom": 1025
+        },
+        {
+          "label": "â†“ã€€PNG Olarak Ä°ndir",
+          "left": 970.78125,
+          "right": 1102.5,
+          "top": 988,
+          "bottom": 1025
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scroll": 390,
+      "controls": [
+        {
+          "label": "â›¶ã€€Tam ekran",
+          "left": 263.609375,
+          "right": 372,
+          "top": 12,
+          "bottom": 46
+        },
+        {
+          "label": "EtkileÅŸime GeÃ§ â†—",
+          "left": 24.8125,
+          "right": 178.21875,
+          "top": 713.40625,
+          "bottom": 760.40625
+        },
+        {
+          "label": "â–·Sahne Demosunu BaÅŸlat",
+          "left": 187.21875,
+          "right": 365.15625,
+          "top": 713.40625,
+          "bottom": 760.40625
+        },
+        {
+          "label": "â†»ã€€Yeni VarlÄ±k OluÅŸtur",
+          "left": 71.8125,
+          "right": 195.328125,
+          "top": 772.40625,
+          "bottom": 806.40625
+        },
+        {
+          "label": "â†“ã€€PNG Olarak Ä°ndir",
+          "left": 203.328125,
+          "right": 318.171875,
+          "top": 772.40625,
+          "bottom": 806.40625
+        }
+      ]
+    }
+  ],
+  "resetHeading": "Sesin nasÄ±l bir varlÄ±ÄŸa dÃ¶nÃ¼ÅŸÃ¼r?",
+  "resetMode": "experience mode-idle",
+  "errors": [],
+  "pngVerified": {
+    "filename": "ECHO-Kozmik.png",
+    "width": 1366,
+    "height": 768
+  }
+}
