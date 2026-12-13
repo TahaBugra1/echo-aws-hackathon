@@ -1,81 +1,145 @@
-# ECHO
+<div align="center">
 
-Güncel deneyimde ilk ses başladıktan sonraki 8 saniyelik yerel analiz, Kıvılcım, Gelgit, Fırtına, Yankı veya Kozmik görsel arketipini seçer. Seçim ses yoğunluğu, yoğunluğun değişimi ve zaman alanı sıfır geçişlerinden türetilen titreşim dokusuna dayanır. Bu sanatsal eşleme ses türü ya da kişi tanıma yapmaz.
+# E C H O
 
-Kimlik Yeni Varlık Oluştur seçilene veya sayfa yeniden yüklenene kadar korunur. Mikrofon ile demo arasında geçiş ve demoyu tekrar oynatma kimliği değiştirmez. Etkileşim biriktikçe uzantılar gelişir. PNG Olarak İndir yalnızca mevcut Canvas görüntüsünü kaydeder. Fiziksel mikrofon ve sınıf ortamındaki performans son kullanıcı tarafından denenmelidir.
+**Turn sound into something you can see.**
 
-Sesini görünür kıl. Ses yoğunluğunu, tarayıcı içinde yaşayan bir dijital sanat sahnesine dönüştüren React + TypeScript uygulaması.
+*Sesinden doğan, seninle gelişen bir dijital varlık.*
 
-## Yerel çalıştırma
+### [▶ echo.amplify.app](https://echo.amplify.app/)
 
-Node.js 22.12 veya üzeri kullanın. Windows PowerShell betik çalıştırma kısıtı varsa `npm` yerine `npm.cmd` kullanın.
+`React 19` · `TypeScript` · `Web Audio API` · `Canvas 2D` · `AWS Amplify Hosting`
 
-```powershell
-npm.cmd ci
-npm.cmd run dev
-```
+<img src="qa-results/v2-demo-22s.png" alt="ECHO — sesten doğan, ışıktan bir dijital varlık" width="860" />
 
-Yerel adres: http://127.0.0.1:5173/ . Mikrofon için localhost veya HTTPS gerekir. `index.html` dosyasını doğrudan açmayın.
+</div>
 
-```powershell
-npm.cmd test
-npm.cmd run build
-npm.cmd run preview
-```
+---
 
-`.npmrc`, npm 10'un Vitest isteğe bağlı eş bağımlılıklarını çözerken karşılaşılan hatasını önlemek için `legacy-peer-deps=true` içerir. Sürümler `package-lock.json` içinde sabitlenmiştir.
+## Fikir
+
+Sesimiz parmak izimiz gibi; tınısı, ritmi ve enerjisi bize özel.
+**ECHO**, konuşmanın ilk saniyelerini dinler ve onu ışıktan bir varlığa dönüştürür.
+Varlık doğduktan sonra kimliği sabit kalır, ama bedeni sesinle yaşamaya devam eder:
+konuştukça şekil değiştirir, büyür ve evrilir.
+
+> ECHO bir test değil, bir enstrümandır. Sesin ölçülebilir özelliklerini görsel bir dile çevirir.
+> Kişilik, duygu ya da cinsiyet tespiti yapmaz.
 
 ## Deneyim
 
-- **Mikrofonu Başlat:** açık kullanıcı etkileşiminden sonra izin ister. Yaklaşık 1,5 saniye sessiz kalın; ortam sesi ölçüldükten sonra ses yoğunluğu sahneyi kontrol eder.
-- **Sahne Demosunu Başlat:** mikrofon izni olmadan 25 saniyelik deterministik sahne çalıştırır. Sessizlik (0–3), uyanış (3–7), yükseliş (7–13), doruk (13–17), dinginlik (17–25).
-- **Durdur:** mikrofon akışını, ses düğümlerini ve AudioContext'i temizler; sahne sakinleşir.
-- **Tekrar Oynat:** demoyu baştan başlatır. Kaynak değiştirmek önceki mikrofon akışını durdurur.
+| Adım | Ne olur |
+|---|---|
+| **1 · Keşif** | Karanlık bir sahnede, doğmayı bekleyen bir ışık silüeti belirir. |
+| **2 · Dinleme** | Mikrofon izni → 1,5 sn ortam sesi kalibrasyonu → ~8 sn konuşma. Canlı dalga formu ve derin/orta/tiz göstergeleri ekranda. |
+| **3 · Doğuş** | Enerji çekirdekte toplanır, ışık patlar, beden biçimlenir; varlığın **adı, arketipi ve formu** ortaya çıkar. |
+| **4 · Etkileşim** | Varlık sesine anlık tepki verir ve konuştukça **4 evrim aşamasından** geçer. |
+| **5 · Yeni varlık** | *Yeni Varlık Oluştur* yeni bir analizle yepyeni bir kimlik doğurur. |
 
-Canvas 2D ile küre, akış halkaları ve parçacık ağı aynı normalize sinyale tepki verir. Tek `requestAnimationFrame` döngüsü kullanılır. Masaüstünde 68, dar ekranlarda 38 parçacık; piksel oranı en fazla 2. Küçük ekran yerleşimi ve azaltılmış hareket tercihi desteklenir.
+Mikrofon olmadan da çalışır: **Örnek Dönüşümü İzle** 58 saniyelik deterministik bir senaryoyla doğuşu, frekans etkilerini ve evrimi bölüm bölüm anlatır. **Beş Arketipi Gör** ise tüm türleri farklı formlarda arka arkaya gösterir.
 
-## Gizlilik ve ayarlar
+## Beş arketip
 
-Ses kaydı, ses yükleme, örnek saklama, konuşma tanıma, harici API, analitik, uzaktan görsel veya font yoktur. AnalyserNode'un geçici örnek tamponu yalnızca yerel RMS hesabı için kullanılır ve durdurmada sıfırlanır. Mikrofon hoparlöre bağlanmaz. Kalibrasyon süresi, gürültü kapısı ve atak/salım parametreleri `src/audio/audioMath.ts`; görsel limitler `src/visual/visualConfig.ts` içindedir.
+| Arketip | Karakter | Hangi ses |
+|---|---|---|
+| **Kozmik** | Katmanlı taç yaprakları, yıldız tozlu filamentler, ileri aşamada büyük kanatlar | Parlak, akıcı, yumuşak |
+| **Gelgit** | Su gibi akan zarlar, denizanası çanları, uzun dokunaçlar | Sakin, kesintisiz, derin |
+| **Fırtına** | Bedeni saran dönen sarmallar, fırtına girdabı, şimşekler | Güçlü, türbülanslı |
+| **Yankı** | Silüetin genişleyen yankı kabukları, ses dalgası uzantıları | Dengeli, ritmik konuşma |
+| **Kıvılcım** | Alevden saçlar, alev dilleri ve kanatları, uçuşan közler | Kesik, vurgulu, enerjik |
 
-## AWS Amplify Hosting — Git olmadan yayınlama
+Her arketip **feminen, maskülen ya da androjen** bir formda doğar. Saç stili, aksesuar ve bakış farklılaşan varyantlarla gelir. Form sesin **perdesinden** sanatsal olarak seçilir; perde belirsizse androjen form oluşur.
 
-Hazır **echo-amplify.zip** dosyasını kullanın. Yeniden paketlemek için proje kökünde:
+## Ses beden nasıl olur
 
-```powershell
-npm.cmd run build
-Compress-Archive -Path .\dist\* -DestinationPath .\echo-amplify.zip -Force
+**Kimlik bir kez kilitlenir.** İlk analizdeki enerji, dinamik, ritim, bant dağılımı, parlaklık, süreklilik ve ses perdesi; arketipi, formu, ismi ve renk tonunu belirler. Etkileşim sırasında yeniden sınıflandırma yapılmaz.
+
+**Beden her an sesle değişir:**
+
+| Ses özelliği | Bedendeki karşılığı |
+|---|---|
+| Derin tonlar (bas) | Omuzlar genişler, zarlar kalınlaşır, çekirdek büyür |
+| Orta frekanslar | Saçlar, zarlar ve uzantılar kıvrılır |
+| Tiz frekanslar | İnce filamentler ve damarlar dallanır |
+| Ses yüksekliği | Işık, hareket ve enerji artar |
+| Sürekli ses | Uzantılar uzar, kanatlar açılır |
+| Ani ses (alkış vb.) | Şok dalgası, kıvılcım patlaması, anlık genişleme |
+| Tını parlaklığı | Saç ve uzantıların yönü salınır |
+
+**Evrim kalıcıdır:** İlk form → Hareket artışı → Yeni katmanlar → Gelişmiş form. Aşamalar yalnızca ileri gider.
+
+## Gizlilik
+
+- Ses **kaydedilmez, saklanmaz, hiçbir yere gönderilmez.** Mikrofon hoparlöre bağlanmaz.
+- Tüm analiz tarayıcıda, Web Audio API ile yapılır.
+- Backend, veritabanı, harici API, yapay zekâ servisi, analitik ve uzak font **yoktur.**
+- *Mikrofonu Durdur* tüm ses izlerini kapatır ve tamponları temizler.
+
+## Teknik mimari
+
+```text
+Mikrofon ─┐
+          ├─► Özellik çıkarımı ─► Ses profili ─► Kimlik (kilitli)
+Demo ─────┘   RMS · 3 bant ·        8 sn          arketip · form ·
+(sentetik)    merkez · vurgu ·                    varyant · tohum
+              perde (YIN)                │
+                     │                   ▼
+                     └──────────► Morfoloji + Evrim ─► Canvas 2D sahnesi
+                                  (anlık)    (kalıcı)   figür · saç · yapılar ·
+                                                        parçacıklar · bloom
 ```
 
-1. AWS konsolunda **Amplify Hosting** sayfasını açın.
-2. **Create new app → Deploy without Git → Next** seçin.
-3. Uygulama adı `echo`, dal adı `production` girin.
-4. Yöntem olarak **Drag and drop** seçip `echo-amplify.zip` yükleyin.
-5. **Save and deploy** seçin; tamamlanınca verilen HTTPS adresini açın.
-6. İlk olarak demoyu oynatın; ardından mikrofon izni vererek kalibrasyon, ses tepkisi ve Durdur düğmesini kontrol edin.
+- **Tek `requestAnimationFrame` döngüsü.** React yalnızca seyreltilmiş arayüz anlık görüntülerini alır; animasyon React durumunu her karede güncellemez.
+- **Aynı boru hattı:** demo ve arketip turu, mikrofonla aynı analiz, kimlik ve çizim kodundan geçer. Sonuçlar önceden çizilmiş animasyonlar değildir.
+- **Uyarlanabilir kalite:** piksel oranı en fazla 2'dir, yavaş cihazlarda ayrıntı otomatik azalır. `prefers-reduced-motion` desteklenir.
+- **PNG dışa aktarma:** arayüz olmadan, o anki sanat eseri 2× çözünürlükte, arka planlı ya da şeffaf indirilir.
 
-ZIP kökünde `index.html`, `favicon.svg` ve `assets/` bulunmalıdır; ZIP içinde üst `dist/` klasörü bulunmamalıdır. Yalnızca statik üretim dosyaları yüklenir. Backend, ortam değişkeni veya AWS SDK gerekmez. Tek sayfa kök adreste çalışır; ek rota ayarı gerektirmez.
+```text
+src/
+├── audio/        audioEngine · features · pitch · audioMath
+├── entity/       profile · identity · morphology · evolution · session · archetypes
+├── demo/         demoScript · showcase
+├── experience/   ExperienceController
+├── visual/       CanvasRenderer · scene · figure · hair · attachments · palette · primitives
+└── components/   arayüz bileşenleri
+```
 
-Resmî yönerge: https://docs.aws.amazon.com/amplify/hosting/userguide/manual-deploys.html
+## Çalıştırma
 
-## Doğrulama durumu
+Node.js 22.12+ gerekir. Windows PowerShell'de `npm` yerine `npm.cmd` kullanın.
 
-Gerçek komut sonuçları `VERIFICATION.md` dosyasındadır. Otomatik testlerde ses hesapları, kalibrasyon, izin hataları, geç izin yanıtı, zaman aşımı, temizlik ve demo evreleri sınanır. Bu testler fiziksel mikrofon testinin yerini tutmaz.
+```powershell
+npm ci
+npm run dev        # geliştirme sunucusu: http://localhost:5173
+npm test           # 34 birim testi
+npm run build      # üretim derlemesi → dist/
+npm run preview    # derlenmiş sürümü yerelde göster
+```
 
-Tarayıcı otomasyonu önceki Escape durdurmasından sonra erişim sağlayamadığı için masaüstü/mobil ekran kontrolü ve gerçek mikrofon testi tamamlanmadı. Yayın öncesi HTTPS üzerinde şu kısa kontrol yapılmalıdır:
+Mikrofon yalnızca `localhost` ya da HTTPS üzerinde çalışır.
 
-- Demo izinsiz başlar, doruğa ulaşır, 25 saniyede biter; tekrar oynatma ve durdurma çalışır.
-- Mikrofon açılışı → ortam ölçümü → ECHO aktif akışı tamamlanır; sesle küre ve halkalar canlanır.
-- Durdur veya demo geçişinden sonra tarayıcının mikrofon göstergesi kapanır.
-- İzin reddedilince hata açıklaması ve demo seçeneği görünür.
-- 390 × 844 ve 1440 × 900 ekranlarda küre görünür, düğmeler erişilebilirdir.
+## AWS Amplify ile yayınlama
 
-## Dört dakikalık sunum akışı
+Uygulama tamamen statiktir; sunucu, ortam değişkeni ya da AWS SDK gerekmez.
 
-- **0:00–0:30:** “ECHO, sesi yerel olarak ışığa ve harekete dönüştüren bir dijital sanat deneyimi.” İlk sahneyi gösterin.
-- **0:30–1:00:** Sahne demosunu başlatın. Üç görsel katmanın yoğunlukla değişimini anlatın.
-- **1:00–2:00:** Mikrofonu başlatın, ölçüm boyunca sessiz kalın; düşük ve güçlü sesle tepkiyi gösterin.
-- **2:00–3:00:** Sessizlikte sakinleşmeyi, güvenli durdurmayı ve yerel ses işleme yaklaşımını anlatın.
-- **3:00–4:00:** Demoyu tekrar oynatın; Canvas performansı ve AWS üzerinde statik HTTPS dağıtımını anlatın.
+1. `npm run build` ile derleyin, ardından `dist/` **içeriğini** (klasörün kendisini değil) zip'leyin.
+2. Amplify Console → **Create new app → Deploy without Git**.
+3. Zip'i sürükleyin. **"needs to be built" seçeneğini işaretlemeyin**, çünkü dosyalar zaten derlenmiş. **Create and deploy** deyin.
+4. Güncelleme için: **Deployments → Create deployment → production**, yeni zip.
 
-Mikrofon kullanılamazsa sunumun tamamını demo üzerinden yapabilirsiniz. Uygulama veri girişi istemez.
+> **Not:** Derleme çıktısı bilerek tek klasör düzeyindedir (`vite.config.ts` → `assetsDir: ''`). Amplify'ın zip yüklemesinde alt klasördeki dosyalar 404 vermişti.
+
+## Dürüst sınırlar
+
+- Arketip eşlemesi bilimsel değil, **sanatsal bir tasarım kararıdır**. Beş arketip olduğu için farklı kişiler aynı arketipi alabilir; isim, varyant ve renk tonu her doğuşta değişir.
+- Sınıflandırma sentetik ses profilleriyle test edildi. Gerçek seslerdeki dağılım henüz geniş bir grupla ölçülmedi.
+- Figürler prosedürel Canvas 2D çizimleridir; konsept görsellerindeki kadar ayrıntılı değildir.
+- Tarayıcıda doğrulanan: derleme, testler, demo akışı ve konsolda hata olmaması. Fiziksel mikrofonla uçtan uca deneme ve mobil görünüm için kullanıcı denemesi önerilir.
+
+<div align="center">
+
+---
+
+**ECHO** · *Sesini görünür kıl.*
+
+</div>
